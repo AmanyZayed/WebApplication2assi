@@ -1,0 +1,8 @@
+﻿@model List<WebApplication2assi.Models.Product>
+
+<h2>Products</h2>
+
+@foreach (var p in Model)
+{
+    <p>@p.Name - @p.Price</p>
+}

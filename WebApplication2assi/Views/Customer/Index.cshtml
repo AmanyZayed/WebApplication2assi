@@ -1,0 +1,8 @@
+﻿@model List<WebApplication2assi.Models.Customer>
+
+<h2>Customers</h2>
+
+@foreach (var c in Model)
+{
+    <p>@c.Id - @c.Name - @c.Email</p>
+}
